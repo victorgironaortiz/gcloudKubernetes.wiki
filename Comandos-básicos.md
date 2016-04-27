@@ -26,7 +26,7 @@ Comprobamos toda nuestra configuración
 
 ##3. Vincular Kubectl con la cuenta gcloud
 
-    gcloud container clusters get-credentials axa-assistance-liferay-poc
+    gcloud container clusters get-credentials my-project
 
 ##4. Crear discos en google cloud
 Para crear un disco en google cloud tan solo tendremos que invocar el siguiente comando:
