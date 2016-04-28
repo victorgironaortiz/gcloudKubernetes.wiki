@@ -23,3 +23,5 @@ Para instalar fabric8 seguir datos: http://fabric8.io/guide/getStarted/gke.html
 Url para entrar al servicio
 
     /api/v1/proxy/namespaces/default/services/fabric8/kubernetes/namespace/default/overview
+
+
