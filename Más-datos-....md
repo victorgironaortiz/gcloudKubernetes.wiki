@@ -16,7 +16,7 @@ Usamos la URL obtenida en la linea KubeUI
 
 Para instalar fabric8 seguir datos: http://fabric8.io/guide/getStarted/gke.html
 
-kc create -f http://central.maven.org/maven2/io/fabric8/apps/console-kubernetes/2.2.104/console-kubernetes-2.2.104-kubernetes.json
+`kc create -f http://central.maven.org/maven2/io/fabric8/apps/console-kubernetes/2.2.104/console-kubernetes-2.2.104-kubernetes.json`
 
 
 
